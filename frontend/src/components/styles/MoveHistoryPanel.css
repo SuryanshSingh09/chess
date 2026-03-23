@@ -1,0 +1,148 @@
+.move-history-panel {
+  background: #16213e;
+  border-radius: 12px;
+  padding: 15px;
+  border: 1px solid #0f3460;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 200px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.panel-header h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.undo-button {
+  padding: 6px 12px;
+  background-color: #ff6b6b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.undo-button:hover:not(:disabled) {
+  background-color: #ff5252;
+  transform: scale(1.05);
+  box-shadow: 0 2px 8px rgba(255, 107, 107, 0.4);
+}
+
+.undo-button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.moves-list {
+  flex: 1;
+  overflow-y: auto;
+  border: 1px solid #0f3460;
+  border-radius: 8px;
+  padding: 10px;
+  background: #0f3460;
+}
+
+.moves-ol {
+  margin: 0;
+  padding-left: 24px;
+  list-style: none;
+}
+
+.moves-ol li {
+  padding: 6px 0;
+  display: flex;
+  gap: 8px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #e0e0e0;
+}
+
+.moves-ol li.last-move {
+  background: #00d4ff30;
+  margin-left: -10px;
+  padding-left: 10px;
+  padding-right: 10px;
+  border-radius: 4px;
+  font-weight: 600;
+  border-left: 2px solid #00d4ff;
+}
+
+.move-number {
+  color: #888;
+  min-width: 24px;
+  text-align: right;
+  font-weight: 600;
+}
+
+.move-notation {
+  font-family: "Courier New", monospace;
+  font-weight: 500;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.move-notation.white-move {
+  color: #fff;
+  background: #1a1a2e;
+  padding: 2px 6px;
+}
+
+.move-notation.black-move {
+  color: #1a1a2e;
+  background: #00d4ff;
+  padding: 2px 6px;
+}
+
+.no-moves {
+  text-align: center;
+  color: #888;
+  margin: 20px 0;
+  font-size: 14px;
+}
+
+.last-move-info {
+  text-align: center;
+  padding: 10px;
+  background: #00d4ff30;
+  border-radius: 6px;
+  font-size: 12px;
+  color: #00d4ff;
+  border: 1px solid #00d4ff;
+}
+
+/* Scrollbar styling */
+.moves-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.moves-list::-webkit-scrollbar-track {
+  background: #0f3460;
+  border-radius: 10px;
+}
+
+.moves-list::-webkit-scrollbar-thumb {
+  background: #00d4ff;
+  border-radius: 10px;
+}
+
+.moves-list::-webkit-scrollbar-thumb:hover {
+  background: #00b8d4;
+}

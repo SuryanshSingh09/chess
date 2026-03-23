@@ -1,0 +1,114 @@
+.currency-display {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: linear-gradient(135deg, #16213e 0%, #0f3460 100%);
+  padding: 8px 16px;
+  border-radius: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  z-index: 1000;
+}
+
+.currency-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.currency-item.animate {
+  animation: coinPulse 0.5s ease;
+}
+
+@keyframes coinPulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+.currency-item.coins {
+  border: 1px solid rgba(255, 215, 0, 0.3);
+}
+
+.currency-item.gems {
+  border: 1px solid rgba(0, 212, 255, 0.3);
+}
+
+.currency-icon {
+  font-size: 18px;
+  line-height: 1;
+}
+
+.currency-amount {
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  min-width: 40px;
+  text-align: center;
+}
+
+.add-currency-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #00d4ff 0%, #0099cc 100%);
+  border: none;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 212, 255, 0.3);
+}
+
+.add-currency-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 8px rgba(0, 212, 255, 0.5);
+}
+
+.add-currency-btn:active {
+  transform: scale(0.95);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .currency-display {
+    top: 10px;
+    right: 10px;
+    padding: 6px 12px;
+    gap: 8px;
+  }
+
+  .currency-item {
+    padding: 3px 8px;
+    gap: 4px;
+  }
+
+  .currency-icon {
+    font-size: 16px;
+  }
+
+  .currency-amount {
+    font-size: 12px;
+    min-width: 30px;
+  }
+
+  .add-currency-btn {
+    width: 24px;
+    height: 24px;
+    font-size: 16px;
+  }
+}
